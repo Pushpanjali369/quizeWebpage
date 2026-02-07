@@ -8,9 +8,30 @@
 
 </head>
 <body>
-    <div class="main">
-        <div class="box">
+    <div class="main"> 
+        <div id="box" class="box">
+          <h2 id="queBox">1) this is the first question</h2>
+            <div class="options">
+                <input id="option1" class="Options" type="radio" value="a" name="option"/>
+                <label for="option1">a) option1</label>
+            </div>
+
+            <div class="options">
+                <input id="option2" class="Options" type="radio" value="b" name="option"/>
+                <label for="option2">b) option2</label>
+            </div>
+
+            <div class="options">
+                <input id="option3" class="Options" type="radio" value="c" name="option"/>
+                <label for="option3">c) option3</label>
+            </div>
+
+            <div class="options">
+                <input id="option4" class="Options" type="radio" value="d" name="option"/>
+                <label for="option4">d) option4</label>
+            </div>
             
+            <button class="btn" onclick="submitQuiz()"><h4>Submit</h4></button>
         </div>
     </div>
 
